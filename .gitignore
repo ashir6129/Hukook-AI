@@ -1,0 +1,56 @@
+# Hukook AI Cloud Deployment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+env/
+venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+notebooks/
+*.ipynb
+temp_*
+*.wav
+*.mp3
+
+# Keep vectorstore for deployment
+!vectorstore/
+
+# Flutter app exclusions
+**/build/
+**/.dart_tool/
+**/pubspec.lock
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+
+# Python extras
+**/.venv/
+**/env/
+**/venv/
+**/__pycache__/
